@@ -76,7 +76,7 @@ const subsidiariesData = [
 
 const devsData = [
   {
-    title: "Sebastian (SB Designs",
+    title: "Sebastian (SB Designs)",
     description: "Founder, CEO and Developer",
     link: "https://sb.is-a.dev",
   },
