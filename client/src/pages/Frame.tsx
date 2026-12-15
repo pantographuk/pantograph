@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Code2 } from "lucide-react";
+import { FaDiscord, FaInstagram, FaThreads, FaYoutube } from "react-icons/fa6";
 
 const navigationItems = [
   { label: "Projects", href: "#projects" },
@@ -69,6 +71,37 @@ const subsidiariesData = [
     description: "Partner of TurquoiseTNT.",
     image: "/assets/tnt.png",
     link: "https://turquoisetnt.one",
+  },
+];
+
+const devsData = [
+  {
+    title: "Developer Name",
+    description: "A short description about the developer.",
+    link: "https://example.com",
+  },
+];
+
+const socialsData = [
+  {
+    title: "Instagram",
+    link: "https://instagram.com/yourusername",
+    Icon: FaInstagram,
+  },
+  {
+    title: "Threads",
+    link: "https://threads.net/@yourusername",
+    Icon: FaThreads,
+  },
+  {
+    title: "YouTube",
+    link: "https://youtube.com/@yourchannel",
+    Icon: FaYoutube,
+  },
+  {
+    title: "Discord",
+    link: "https://discord.gg/yourinvite",
+    Icon: FaDiscord,
   },
 ];
 
@@ -177,6 +210,38 @@ export const Frame = (): JSX.Element => {
           </p>  
         </div> 
       </section> 
+      {/* Devs Section */}
+      <section id="devs" className="px-4 py-12">
+        <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('devs') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+          <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('devs') ? 'animate-slide-in-left' : ''}`} data-testid="heading-devs">Devs</h2>
+          <div className="grid grid-cols-1 gap-4">
+            {devsData.map((dev, index) => (
+              <Card
+                key={dev.title}
+                className={`bg-[#EBEBEB] border-[#1F512A]/20 overflow-hidden backdrop-blur-sm hover:bg-[#E8E8E8] hover:border-[#1F512A]/40 transition-all duration-500 shadow-lg hover:shadow-xl hover:scale-105 hover:-translate-y-2 ${visibleSections.has('devs') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}
+                style={{ animationDelay: `${index * 150}ms` }}
+                data-testid={`card-dev-${index}`}
+              >
+                <a href={dev.link} target="_blank" rel="noopener noreferrer" className="block">
+                  <CardContent className="p-4">
+                    <div className="flex items-center gap-4">
+                      <Code2 aria-hidden="true" className="w-14 h-14 p-3 rounded-xl bg-[#1F512A]/10 flex-shrink-0" />
+                      <div className="flex-1 min-w-0">
+                        <h3 className="font-dm-mono font-medium text-base mb-1 text-[#1F512A]" data-testid={`text-dev-title-${index}`}>
+                          {dev.title}
+                        </h3>
+                        <p className="text-[#1F512A]/85 text-sm" data-testid={`text-dev-description-${index}`}>
+                          {dev.description}
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </a>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
       {/* Projects Section */} 
       <section id="projects" className="px-4 py-12"> 
         <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('projects') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}> 
@@ -255,6 +320,32 @@ export const Frame = (): JSX.Element => {
           </div>  
         </div>  
       </section>  
+
+      {/* Socials Section */}
+      <section id="socials" className="px-4 py-12">
+        <div className={`max-w-sm lg:max-w-md mx-auto space-y-6 transition-all duration-1000 ${visibleSections.has('socials') ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
+          <h2 className={`text-2xl lg:text-3xl font-bold text-[#1F512A] transition-all duration-800 ${visibleSections.has('socials') ? 'animate-slide-in-left' : ''}`} data-testid="heading-socials">Socials</h2>
+          <div className="grid grid-cols-2 gap-4">
+            {socialsData.map(({ title, link, Icon }, index) => (
+              <Card
+                key={title}
+                className={`bg-[#EBEBEB] border-[#1F512A]/20 backdrop-blur-sm shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1 ${visibleSections.has('socials') ? 'animate-slide-in-up' : 'opacity-0 translate-y-10'}`}
+                style={{ animationDelay: `${index * 100}ms` }}
+                data-testid={`card-social-${index}`}
+              >
+                <a href={link} target="_blank" rel="noopener noreferrer" className="block">
+                  <CardContent className="p-5 flex flex-col items-center gap-3 text-center">
+                    <Icon aria-hidden="true" className="w-7 h-7 text-[#1F512A]" />
+                    <h3 className="font-dm-mono font-medium text-base text-[#1F512A]" data-testid={`text-social-title-${index}`}>
+                      {title}
+                    </h3>
+                  </CardContent>
+                </a>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Contact Section */}  
       <section id="contact" className="px-4 py-12">  
