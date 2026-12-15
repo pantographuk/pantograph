@@ -6,7 +6,7 @@ import { FaDiscord, FaInstagram, FaThreads, FaYoutube } from "react-icons/fa6";
 
 const navigationItems = [
   { label: "Projects", href: "#projects" },
-  { label: "Companies", href: "#contact" },
+  { label: "Contact", href: "#contact" },
 ];
 
 const projectsData = [
