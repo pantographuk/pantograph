@@ -76,31 +76,31 @@ const subsidiariesData = [
 
 const devsData = [
   {
-    title: "Developer Name",
-    description: "A short description about the developer.",
-    link: "https://example.com",
+    title: "Sebastian (SB Designs",
+    description: "Founder, CEO and Developer",
+    link: "https://sb.is-a.dev",
   },
 ];
 
 const socialsData = [
   {
     title: "Instagram",
-    link: "https://instagram.com/yourusername",
+    link: "https://instagram.com/pantographuk",
     Icon: FaInstagram,
   },
   {
     title: "Threads",
-    link: "https://threads.net/@yourusername",
+    link: "https://threads.com/@pantographuk",
     Icon: FaThreads,
   },
   {
     title: "YouTube",
-    link: "https://youtube.com/@yourchannel",
+    link: "https://youtube.com/@pantographuk",
     Icon: FaYoutube,
   },
   {
     title: "Discord",
-    link: "https://discord.gg/yourinvite",
+    link: "https://discord.gg/FvhT8Ncpef",
     Icon: FaDiscord,
   },
 ];
