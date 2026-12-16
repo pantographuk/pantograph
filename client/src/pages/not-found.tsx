@@ -23,11 +23,13 @@ export default function NotFound(): JSX.Element {
       {/* Fixed Header with Liquid Glass Effect */}
       <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>
         <div className="flex items-center justify-between max-w-lg mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-4 py-4 border border-[#1F512A]/20">
-          <img
-            className="h-7 w-auto max-w-[150px]"
-            alt="pantograph"
-            src="/assets/pantograph-logo.png"
-          />
+          <Link href="/" aria-label="Pantograph home">
+            <img
+              className="h-7 w-auto max-w-[150px]"
+              alt="pantograph"
+              src="/assets/pantograph-logo.png"
+            />
+          </Link>
           <div className="flex gap-1">
             {navigationItems.map((item, index) => (
               <Button
@@ -72,11 +74,13 @@ export default function NotFound(): JSX.Element {
       <footer className="px-4 py-12">
         <div className="max-w-sm lg:max-w-md mx-auto text-center space-y-6">
           <div className="flex items-center justify-center gap-3 mb-6 animate-fade-in-up">
-            <img
-              className="h-10 w-auto"
-              alt="pantograph Logo"
-              src="/assets/pantograph-logo.png"
-            />
+            <Link href="/" aria-label="Pantograph home">
+              <img
+                className="h-10 w-auto"
+                alt="pantograph Logo"
+                src="/assets/pantograph-logo.png"
+              />
+            </Link>
           </div>
           <p className="text-[#1F512A]/80 text-sm animate-fade-in-up delay-200" data-testid="text-copyright">@gosbdev | © pantograph {new Date().getFullYear()}</p>
         </div>
