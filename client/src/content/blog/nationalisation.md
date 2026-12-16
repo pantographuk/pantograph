@@ -24,24 +24,7 @@ Despite the possible advantages, the cost to move TOCs to public ownership and m
 
 ## Which Railways Are Currently Nationalised?
 
-The British railway network is currently transitioning to nationalisation, under the government-run operating company GBR. So far, almost 50% of TOCs have been nationalised, including GreaterAnglia, C2C, and South Western Railway. The table below outlined which railways have nationalised or are set to be.
-
-| TOC | Nationalised |
-|---|---|
-| LNER | June 2018 |
-| Northern Trains | March 2020 |
-| Southeastern | October 2021 |
-| TransPennine | May 2023 |
-| SWR | May 2025 |
-| c2c | July 2025 |
-| GreaterAnglia | October 2025 |
-| West Midlands | February 2026 |
-| Thameslink | May 2026 |
-| Chiltern Railways | September 2026 |
-| GWR | December 2026 |
-| Avanti West Coast | March 2027 |
-| CrossCountry | Late 2027 |
-| East Midlands Railway | Late 2027 |
+The British railway network is currently transitioning to nationalisation, under the government-run operating company GBR. So far, almost 50% of TOCs have been nationalised, including GreaterAnglia, C2C, and South Western Railway.
 
 ## The Future
 
