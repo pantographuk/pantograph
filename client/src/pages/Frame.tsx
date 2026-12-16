@@ -86,17 +86,17 @@ const devsData = [
 const socialsData = [
   {
     title: "Instagram",
-    link: "https://instagram.com/pantographuk",
+    link: "https://instagram.com/pantograph_uk",
     Icon: FaInstagram,
   },
   {
     title: "Threads",
-    link: "https://threads.com/@pantographuk",
+    link: "https://threads.com/@pantograph_uk",
     Icon: FaThreads,
   },
   {
     title: "YouTube",
-    link: "https://youtube.com/@pantographuk",
+    link: "https://youtube.com/@pantograph_uk",
     Icon: FaYoutube,
   },
   {
