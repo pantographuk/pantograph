@@ -1,9 +1,8 @@
 ---
 title: "Welcome to the pantograph blog!"
-date: 2025-01-15
+date: 2026-11-01
 category: Company
-tags: Welcome, Updates
-description: "A place for news, ideas and stories from across Pantograph."
+description: "A place for news, ideas and stories from across pantograph."
 ---
 
 ## What you'll find here
