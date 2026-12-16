@@ -9,12 +9,9 @@ export default function Blog(): JSX.Element {
       <main className="px-4 pb-12 pt-32">
         <div className="mx-auto max-w-3xl space-y-8">
           <section className="space-y-3">
-            <p className="font-dm-mono text-sm uppercase tracking-[0.2em] text-[#1F512A]/65">
-              Pantograph journal
-            </p>
-            <h1 className="text-4xl font-bold leading-tight sm:text-6xl">Notes from the journey.</h1>
+            <h1 className="text-4xl font-bold leading-tight sm:text-6xl">Blog</h1>
             <p className="max-w-2xl text-base leading-relaxed text-[#1F512A]/85 sm:text-lg">
-              Stories, updates and ideas from the people and projects moving Pantograph forward.
+              News, updates, stories and more from the pantograph team.
             </p>
           </section>
 
