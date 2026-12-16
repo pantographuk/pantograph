@@ -1,7 +1,7 @@
 ---
 title: "The Nationalisation of Britain's Railways"
 date: 2026-11-15
-category: Transport
+category: Travel
 description: "An exploration of the history, advantages and disadvantages of railway nationalisation in Britain, including the transition towards Great British Railways."
 ---
 
