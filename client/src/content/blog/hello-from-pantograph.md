@@ -3,7 +3,7 @@ title: "Hello from Pantograph"
 date: 2025-01-15
 category: Company
 tags: Welcome, Updates
-excerpt: "A place for news, ideas and stories from across Pantograph."
+description: "A place for news, ideas and stories from across Pantograph."
 ---
 
 Welcome to the Pantograph journal — a place to share what we're making and what we're learning along the way.
