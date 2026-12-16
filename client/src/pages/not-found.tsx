@@ -1,14 +1,11 @@
 import React, { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 
 const navigationItems = [
-  { label: "Projects", href: "#projects" },
-  { label: "Companies", href: "#subsidiaries" },
+  { label: "Home", href: "/" },
+  { label: "Blog", href: "/blog" },
 ];
-
-const scrollToSection = (href: string) => {
-  window.location.href = "/?scroll=" + href.slice(1);
-};
 
 const navigateHome = () => {
   window.location.href = "/";
@@ -35,14 +32,14 @@ export default function NotFound(): JSX.Element {
             {navigationItems.map((item, index) => (
               <Button
                 key={item.href}
+                asChild
                 variant="ghost"
                 size="sm"
-                onClick={() => scrollToSection(item.href)}
                 className={`text-xs px-2 py-1 text-[#1F512A]/80 hover:text-[#1F512A] hover:bg-[#1F512A]/10 rounded-full transition-all duration-500 hover:scale-105 ${isVisible ? 'animate-slide-in-right' : ''}`}
                 style={{ animationDelay: `${index * 100}ms` }}
-                data-testid={`nav-${item.href.slice(1)}`}
+                data-testid={`nav-${item.label.toLowerCase()}`}
               >
-                {item.label}
+                <Link href={item.href}>{item.label}</Link>
               </Button>
             ))}
           </div>
