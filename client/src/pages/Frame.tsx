@@ -1,12 +1,13 @@
 import React, { useEffect, useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 import { Code2 } from "lucide-react";
 import { FaDiscord, FaInstagram, FaThreads, FaYoutube } from "react-icons/fa6";
 
 const navigationItems = [
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Blog", href: "/blog" },
 ];
 
 const projectsData = [
@@ -163,14 +164,14 @@ export const Frame = (): JSX.Element => {
             {navigationItems.map((item, index) => (
               <Button
                 key={item.href}
+                asChild
                 variant="ghost"
                 size="sm"
-                onClick={() => scrollToSection(item.href)}
                 className={`text-xs px-2 py-1 text-[#1F512A]/80 hover:text-[#1F512A] hover:bg-[#1F512A]/10 rounded-full transition-all duration-500 hover:scale-105 ${isVisible ? 'animate-slide-in-right' : ''}`}
                 style={{ animationDelay: `${index * 100}ms` }}
-                data-testid={`nav-${item.href.slice(1)}`}
+                data-testid={`nav-${item.label.toLowerCase()}`}
               >
-                {item.label}
+                <Link href={item.href}>{item.label}</Link>
               </Button>
             ))}
           </div>
@@ -185,13 +186,23 @@ export const Frame = (): JSX.Element => {
           <p className={`text-base lg:text-xl text-[#1F512A]/90 font-medium transition-all duration-1200 delay-300 ${isVisible ? 'animate-fade-in-up' : ''}`}> 
             Innovative technology driving a more connected, seamless and intelligent travel and transport industry.
           </p> 
-          <Button 
-            className="bg-[#1F512A] hover:bg-[#163B20] text-[#F2EDE9] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1" 
-            data-testid="button-explore" 
-            onClick={() => scrollToSection('#projects')}
-          > 
-            Explore
-          </Button>
+          <div className="flex flex-wrap justify-center gap-3">
+            <Button
+              className="bg-[#1F512A] hover:bg-[#163B20] text-[#F2EDE9] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1"
+              data-testid="button-explore"
+              onClick={() => scrollToSection('#projects')}
+            >
+              Explore
+            </Button>
+            <Button
+              asChild
+              variant="outline"
+              className="border-[#1F512A]/30 bg-[#EBEBEB]/70 px-8 py-3 text-base font-medium text-[#1F512A] shadow-lg transition-all duration-500 hover:-translate-y-1 hover:scale-105 hover:bg-[#EBEBEB] hover:shadow-xl"
+              data-testid="button-blog"
+            >
+              <Link href="/blog">Blog</Link>
+            </Button>
+          </div>
         </div>
         <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
           <div className="w-6 h-10 border-2 border-[#1F512A]/30 rounded-full flex justify-center">
