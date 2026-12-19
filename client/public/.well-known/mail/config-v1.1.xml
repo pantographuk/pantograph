@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <clientConfig version="1.1">
-  <emailProvider id="aramid.uk">
-    <domain>aramid.uk</domain>
+  <emailProvider id="pantograph.uk">
+    <domain>pantograph.uk</domain>
 
-    <displayName>Aramid Mail</displayName>
-    <displayShortName>Aramid</displayShortName>
+    <displayName>pantograph Mail</displayName>
+    <displayShortName>pantograph</displayShortName>
 
     <!-- IMAP (preferred) -->
     <incomingServer type="imap">
