@@ -89,7 +89,7 @@ function renderMarkdown(source) {
 }
 
 function renderPage(page, content, structuredData, type = "article") {
-  const title = page.titleTag ?? `${page.title} | Pantograph`;
+  const title = page.titleTag ?? `pantograph`;
   const canonicalUrl = `${siteUrl}${page.path}`;
   const encodedSchema = JSON.stringify(structuredData).replace(/</g, "\\u003c");
   const metadata = [
