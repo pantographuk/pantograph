@@ -128,7 +128,7 @@ const posts = (await Promise.all(fileNames.map(async (fileName) =>
 
 const homePage = {
   path: "/",
-  titleTag: "Pantograph | Transport, Technology & Digital Experiences",
+  titleTag: "pantograph",
   description: "Pantograph is a London multimedia company creating transport games, digital experiences and technology for a more connected world.",
 };
 await fs.writeFile(
