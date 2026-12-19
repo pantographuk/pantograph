@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Autodiscover xmlns="http://schemas.microsoft.com/exchange/autodiscover/responseschema/2006">
+  <Response xmlns="http://schemas.microsoft.com/exchange/autodiscover/outlook/responseschema/2006a">
+    <Account>
+      <AccountType>email</AccountType>
+      <Action>settings</Action>
+
+      <!-- IMAP -->
+      <Protocol>
+        <Type>IMAP</Type>
+        <Server>mail.oqumail.com</Server>
+        <Port>993</Port>
+        <DomainRequired>off</DomainRequired>
+        <LoginName />
+        <SPA>off</SPA>
+        <SSL>on</SSL>
+        <AuthRequired>on</AuthRequired>
+      </Protocol>
+
+      <!-- SMTP - STARTTLS only -->
+      <Protocol>
+        <Type>SMTP</Type>
+        <Server>mail.oqumail.com</Server>
+        <Port>587</Port>
+        <DomainRequired>off</DomainRequired>
+        <LoginName />
+        <SPA>off</SPA>
+        <Encryption>TLS</Encryption>
+        <AuthRequired>on</AuthRequired>
+        <UsePOPAuth>off</UsePOPAuth>
+        <SMTPLast>off</SMTPLast>
+      </Protocol>
+
+    </Account>
+  </Response>
+</Autodiscover>
