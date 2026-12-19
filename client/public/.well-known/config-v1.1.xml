@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clientConfig version="1.1">
+  <emailProvider id="aramid.uk">
+    <domain>aramid.uk</domain>
+
+    <displayName>Aramid Mail</displayName>
+    <displayShortName>Aramid</displayShortName>
+
+    <!-- IMAP (preferred) -->
+    <incomingServer type="imap">
+      <hostname>mail.oqumail.com</hostname>
+      <port>993</port>
+      <socketType>SSL</socketType>
+      <authentication>password-cleartext</authentication>
+      <username>%EMAILADDRESS%</username>
+    </incomingServer>
+
+    <!-- IMAP STARTTLS fallback -->
+    <incomingServer type="imap">
+      <hostname>mail.oqumail.com</hostname>
+      <port>143</port>
+      <socketType>STARTTLS</socketType>
+      <authentication>password-cleartext</authentication>
+      <username>%EMAILADDRESS%</username>
+    </incomingServer>
+
+    <!-- SMTP - STARTTLS only -->
+    <outgoingServer type="smtp">
+      <hostname>mail.oqumail.com</hostname>
+      <port>587</port>
+      <socketType>STARTTLS</socketType>
+      <authentication>password-cleartext</authentication>
+      <username>%EMAILADDRESS%</username>
+    </outgoingServer>
+
+  </emailProvider>
+</clientConfig>
