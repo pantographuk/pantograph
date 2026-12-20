@@ -8,6 +8,21 @@
   .all-\[unset\] {
     all: unset;
   }
+
+  .liquid-glass-nav {
+    position: relative;
+    isolation: isolate;
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    background:
+      radial-gradient(120% 180% at 0% 0%, rgba(255, 255, 255, 0.7), transparent 58%),
+      linear-gradient(135deg, rgba(255, 255, 255, 0.62), rgba(245, 245, 245, 0.42) 48%, rgba(255, 255, 255, 0.58));
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    backdrop-filter: blur(24px) saturate(180%);
+    box-shadow:
+      0 10px 32px rgba(31, 81, 42, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9),
+      inset 0 -1px 0 rgba(31, 81, 42, 0.08);
+  }
 }
 
 @layer base {
