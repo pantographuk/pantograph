@@ -151,7 +151,7 @@ export const Frame = (): JSX.Element => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#F2EDE9] text-[#1F512A] font-['DM_Sans'] overflow-x-hidden">
+    <div className="min-h-screen bg-[#F0ECE8] text-[#1F512A] font-['DM_Sans'] overflow-x-hidden">
       {/* Fixed Header with Liquid Glass Effect */}
       <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>      
         <div className="flex items-center justify-between max-w-lg mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-4 py-4 border border-[#1F512A]/20">
@@ -190,7 +190,7 @@ export const Frame = (): JSX.Element => {
           </p> 
           <div className="flex flex-wrap justify-center gap-3">
             <Button
-              className="bg-[#1F512A] hover:bg-[#163B20] text-[#F2EDE9] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1"
+              className="bg-[#1F512A] hover:bg-[#163B20] text-[#F0ECE8] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1"
               data-testid="button-explore"
               onClick={() => scrollToSection('#projects')}
             >
@@ -284,7 +284,7 @@ export const Frame = (): JSX.Element => {
                       </p> 
                       {project.status && (
                         <span  
-                          className={`inline-block px-3 py-1 rounded-full text-xs font-medium text-[#F2EDE9] ${project.statusColor} animate-pulse`} 
+                          className={`inline-block px-3 py-1 rounded-full text-xs font-medium text-[#F0ECE8] ${project.statusColor} animate-pulse`}
                           data-testid={`status-${index}`}
                         >
                           {project.status}  

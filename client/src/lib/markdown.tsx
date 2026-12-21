@@ -81,7 +81,7 @@ export function MarkdownContent({ source }: { source: string }): JSX.Element {
       }
       index += 1;
       blocks.push(
-        <pre key={blocks.length} className="overflow-x-auto rounded-xl bg-[#1F512A] p-4 text-sm text-[#F2EDE9]">
+        <pre key={blocks.length} className="overflow-x-auto rounded-xl bg-[#1F512A] p-4 text-sm text-[#F0ECE8]">
           <code className="font-dm-mono">{codeLines.join("\n")}</code>
         </pre>,
       );
