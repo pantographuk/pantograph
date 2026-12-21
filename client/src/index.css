@@ -85,7 +85,7 @@
 
   body {
     @apply text-foreground;
-    background: #F2EDE9;
+    background: #F0ECE8;
     background-attachment: fixed;
     font-family: 'DM Sans', sans-serif;
     font-feature-settings: "rlig" 1, "calt" 1;

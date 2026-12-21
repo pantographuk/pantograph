@@ -19,7 +19,7 @@ export default function NotFound(): JSX.Element {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#F2EDE9] text-[#1F512A] font-['DM_Sans'] overflow-x-hidden flex flex-col">
+    <div className="min-h-screen bg-[#F0ECE8] text-[#1F512A] font-['DM_Sans'] overflow-x-hidden flex flex-col">
       {/* Fixed Header with Liquid Glass Effect */}
       <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>
         <div className="flex items-center justify-between max-w-lg mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-4 py-4 border border-[#1F512A]/20">
@@ -61,7 +61,7 @@ export default function NotFound(): JSX.Element {
             Did you forget to add the page to the router?
           </p>
           <Button
-            className="bg-[#1F512A] hover:bg-[#163B20] text-[#F2EDE9] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1"
+            className="bg-[#1F512A] hover:bg-[#163B20] text-[#F0ECE8] px-8 py-3 rounded-full text-base font-medium shadow-lg hover:shadow-xl transition-all duration-500 hover:scale-105 hover:-translate-y-1"
             data-testid="button-back"
             onClick={navigateHome}
           >
