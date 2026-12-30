@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
+import { SeasonalNavLights } from "@/components/SeasonalNavLights";
 
 const navigationItems = [
   { label: "Home", href: "/" },
@@ -22,7 +23,8 @@ export default function NotFound(): JSX.Element {
     <div className="min-h-screen bg-[#F0ECE8] text-[#1F512A] font-['DM_Sans'] overflow-x-hidden flex flex-col">
       {/* Fixed Header with Liquid Glass Effect */}
       <header className={`fixed top-0 left-0 right-0 z-50 px-4 py-4 transition-all duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>
-        <div className="flex items-center justify-between max-w-lg mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-4 py-4 border border-[#1F512A]/20">
+        <div className="relative flex items-center justify-between max-w-lg mx-auto bg-[#EBEBEB]/80 backdrop-blur-md rounded-full px-4 py-4 border border-[#1F512A]/20">
+          <SeasonalNavLights />
           <Link href="/" aria-label="Pantograph home">
             <img
               className="h-7 w-auto max-w-[150px]"

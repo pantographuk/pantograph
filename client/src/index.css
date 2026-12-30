@@ -100,6 +100,55 @@
     font-family: 'DM Mono', monospace;
   }
 
+  .seasonal-nav-lights {
+    position: absolute;
+    inset: -8px;
+    width: calc(100% + 16px);
+    height: calc(100% + 16px);
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  .seasonal-nav-lights__wire {
+    fill: none;
+    stroke: #355b39;
+    stroke-width: 1.2;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .seasonal-nav-lights__bulb {
+    fill: #e53935;
+    filter: drop-shadow(0 0 2px currentColor);
+    animation: christmas-light-cycle 2s steps(1, end) infinite;
+  }
+
+  @keyframes christmas-light-cycle {
+    0%, 100% {
+      fill: #e53935;
+      filter: drop-shadow(0 0 3px #e53935);
+    }
+    25% {
+      fill: #43a047;
+      filter: drop-shadow(0 0 3px #43a047);
+    }
+    50% {
+      fill: #1e88e5;
+      filter: drop-shadow(0 0 3px #1e88e5);
+    }
+    75% {
+      fill: #fdd835;
+      filter: drop-shadow(0 0 3px #fdd835);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .seasonal-nav-lights__bulb {
+      animation: none;
+      fill: #e53935;
+      filter: drop-shadow(0 0 3px #e53935);
+    }
+  }
+
   /* Custom animations */
   @keyframes fade-in-up {
     from {

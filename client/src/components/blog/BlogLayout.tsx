@@ -1,12 +1,14 @@
 import type { ReactNode } from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
+import { SeasonalNavLights } from "@/components/SeasonalNavLights";
 
 export function BlogLayout({ children }: { children: ReactNode }): JSX.Element {
   return (
     <div className="min-h-screen overflow-x-hidden bg-[#F0ECE8] font-['DM_Sans'] text-[#1F512A]">
       <header className="fixed left-0 right-0 top-0 z-50 px-4 py-4">
-        <div className="mx-auto flex max-w-lg items-center justify-between rounded-full border border-[#1F512A]/20 bg-[#EBEBEB]/80 px-4 py-4 backdrop-blur-md">
+        <div className="relative mx-auto flex max-w-lg items-center justify-between rounded-full border border-[#1F512A]/20 bg-[#EBEBEB]/80 px-4 py-4 backdrop-blur-md">
+          <SeasonalNavLights />
           <Link href="/" aria-label="Pantograph home">
             <img className="h-7 w-auto max-w-[150px]" alt="Pantograph" src="/assets/pantograph-logo.png" />
           </Link>
